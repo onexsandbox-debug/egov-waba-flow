@@ -1,0 +1,6 @@
+# Never commit the private key
+*.pem
+.env
+.env.*
+node_modules/
+.vercel/
